@@ -34,4 +34,6 @@ func main() {
 		return counts[b] - counts[a]
 	})
 	fmt.Println(k[0] * k[1] * k[2])
+	li := len(k) - 1
+	fmt.Println(k[li] * k[li-1] * k[li-2])
 }
